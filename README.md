@@ -6,6 +6,14 @@
   <i>A simple and efficient tool to send <code>.pkg</code> files to your PlayStation 4 console over local network.</i>
 </p>
 
+<div align="center">
+  <img src="https://img.shields.io/badge/Estado-Finalizado%20%2F%20Sin%20soporte-lightgrey?style=flat-square" alt="Estado: Finalizado" />
+</div>
+
+> [!NOTE]
+> **Proyecto finalizado y sin mantenimiento activo.**  
+> La aplicación funciona correctamente tal como está, por lo que no recibirá nuevas actualizaciones ni soporte. El repositorio permanece disponible únicamente para consulta y descarga.
+
 ---
 
 ## 🇪🇸 Español
